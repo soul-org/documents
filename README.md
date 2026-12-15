@@ -1,5 +1,9 @@
 # SOUL 
 
+## Runbooks
+
+- [Monitoring and alerting plan](runbooks/monitoring.md) (proposed)
+
 SOUL - Saving Oriented Universal Lottery
 
 The application is a web3 dapp platform to provide its users an ability to invest in a loss-less lottery which is also a savings product.
