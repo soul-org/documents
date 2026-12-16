@@ -47,12 +47,17 @@ Draws happen automatically on a timer. A draw runs once the time is up, at least
 
 On the **Pools** page, choose **Withdraw** and confirm in your wallet. This returns everything you've deposited, in one go.
 
-You can't withdraw during the short time a draw is being worked out. Wait a few minutes and try again.
+You can't withdraw while a draw is being worked out. Normally that takes a few minutes, but a stuck draw can block withdrawals for good. See "Can I lose my deposit?" below.
 
 ## Questions
 
 **Can I lose my deposit?**
-The pool is built so that only you can withdraw your own deposits, and the prize comes from a separate prize fund. The contracts haven't passed a security review yet, though, so treat this as a test with test money only. There's also a known gap: if a draw never finishes, withdrawals stay blocked until it does. A fix is planned.
+The pool is built so that only you can withdraw your own deposits, and the prize comes from a separate prize fund. The contracts haven't passed a security review yet, though, so treat this as a test with test money only.
+
+There's also a serious known gap: withdrawals are switched off while a draw is being worked out, and a draw can get stuck and never finish. If that happens, every deposit in the pool stays locked, with no way to get it out, until a fix to the contract is released. With the current version of the contract this is likely, so don't deposit anything you need back.
+
+**If I withdraw, am I still in the draw?**
+Yes. Withdrawing returns your deposit but doesn't remove your entries from the current draw, so you can still win it. From the next draw on, you're only entered if you deposit again.
 
 **Where does the prize come from?**
 The plan is for prizes to come from staking rewards earned on the pool's deposits. That part isn't connected yet, so for now the SOUL team adds each prize by hand.
