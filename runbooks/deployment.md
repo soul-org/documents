@@ -16,8 +16,8 @@ Never put a private key, seed phrase or API key in this repo, a script, a ticket
 - **gcloud CLI:** signed in to the GCP project that runs `soul-analytics-api`.
 - **Vercel:** access to the project that hosts the web app.
 - **A Fuji deployer wallet:** holding test AVAX and test LINK.
-  - The scripts on `main` read the signer from `PRIVATE_KEY` (`vm.envUint("PRIVATE_KEY")`).
-  - The target is a Foundry keystore instead: `cast wallet import <name> --interactive`, then `--account <name>` on each command. This needs a change in be-contracts first.
+  - Import it once into a Foundry keystore: `cast wallet import <name> --interactive`. Then pass `--account <name>` on each command.
+  - The VRF subscription steps in the scripts on `main` still read `PRIVATE_KEY` (`vm.envUint("PRIVATE_KEY")`). Moving them to the keystore needs a change in be-contracts.
   - Until then, set `PRIVATE_KEY` only in the shell session that deploys, and never in a file that's committed.
 
 ## Gates
