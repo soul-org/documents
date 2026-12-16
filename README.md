@@ -55,9 +55,17 @@ Each lottery pool will be backed by staking validators to generate the winning a
 - Chainlink Functions, UpKeep and Random Number generator
 - Solidity
 - Foundry
-- NextJS, ReactJS
+- React with Vite (the 2024 plan said NextJS)
 - Docker
 - Github and Github pipelines
 - Whimsical
 - Dicord
   
+
+## Current stack and deployment
+
+The diagrams above are from 2024. For what's built today and how to deploy it:
+
+- [Current stack](architecture/current-stack.md): where the code differs from the diagrams
+- [Deployment runbook](runbooks/deployment.md): contracts on Fuji, the web app on Vercel and the API on Cloud Run
+- [MVP readiness assessment (5 Nov 2026)](https://github.com/soul-org/mr-soul/blob/main/docs/MVP_READINESS.md)
