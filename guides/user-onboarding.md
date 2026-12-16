@@ -15,7 +15,7 @@ Write your recovery phrase on paper and keep it private. Nobody from SOUL will e
 
 ## 2. Add the Fuji test network
 
-Fuji is Avalanche's test network, chain ID 43113. Most wallets can add it for you: when you connect to SOUL and the app asks to switch networks, approve it in your wallet.
+Fuji is Avalanche's test network, chain ID 43113. Core can switch to it in its settings by turning on testnet mode. In MetaMask, add Avalanche Fuji as a network and switch to it before you connect.
 
 ## 3. Get free test AVAX
 
