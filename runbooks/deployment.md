@@ -136,5 +136,6 @@ gcloud run services update-traffic soul-analytics-api --region australia-southea
 
 ## Related
 
+- [Monitoring and alerting plan](monitoring.md): alerts go to Slack; set them up before the first Fuji deploy
 - [Current stack and how it differs from the 2024 diagrams](../architecture/current-stack.md)
 - [MVP readiness assessment (5 Nov 2026)](https://github.com/soul-org/mr-soul/blob/main/docs/MVP_READINESS.md)

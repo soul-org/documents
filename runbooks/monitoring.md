@@ -6,7 +6,13 @@ This plan covers what to watch for the MVP, the threshold that raises an alert, 
 
 ## Alert destination
 
-All alerts go to one private channel that the SOUL team watches. **The channel is not chosen yet**; pick one (for example a private Slack channel or a team email list) and record it here by name only. Do not put personal email addresses, phone numbers, webhook URLs or keys in this repo. Webhook URLs and tokens live in Secret Manager or the alerting tool's own settings.
+All alerts go to **Slack**, in one private channel that the SOUL team watches. The channel hasn't been created yet; once it is, record its name here (name only). Do not put personal email addresses, phone numbers, webhook URLs or keys in this repo. Webhook URLs and tokens live in Secret Manager or the alerting tool's own settings.
+
+How each source reaches Slack:
+
+- **Cloud Monitoring** (API uptime): add a Slack notification channel in Cloud Monitoring and attach it to the alerting policy.
+- **Scheduled contract checks** (draws, upkeep, balances): post through a Slack incoming webhook whose URL is read from Secret Manager at run time.
+- **Vercel** (frontend errors): use Vercel's Slack integration, pointed at the same channel.
 
 Severity decides how fast someone looks:
 
@@ -48,5 +54,5 @@ Before calling an alert done, trigger it once on Fuji or a local Anvil chain and
 
 ## Related
 
-- Deployment runbook: documents #2 (not written yet). Link this plan from it once it exists.
+- Deployment runbook: [runbooks/deployment.md](deployment.md). Set up the alerts in this plan before the first Fuji deploy.
 - MVP readiness assessment: https://github.com/soul-org/mr-soul/blob/main/docs/MVP_READINESS.md

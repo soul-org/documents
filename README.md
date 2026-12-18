@@ -2,6 +2,7 @@
 
 ## Runbooks
 
+- [Deployment runbook](runbooks/deployment.md)
 - [Monitoring and alerting plan](runbooks/monitoring.md) (proposed)
 
 SOUL - Saving Oriented Universal Lottery
