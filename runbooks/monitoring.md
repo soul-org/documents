@@ -6,7 +6,7 @@ This plan covers what to watch for the MVP, the threshold that raises an alert, 
 
 ## Alert destination
 
-All alerts go to **Slack**, in one private channel that the SOUL team watches. The channel hasn't been created yet; once it is, record its name here (name only). Do not put personal email addresses, phone numbers, webhook URLs or keys in this repo. Webhook URLs and tokens live in Secret Manager or the alerting tool's own settings.
+All alerts go to the **#bot-status** Slack channel, which the SOUL team and its bots already watch. Do not put personal email addresses, phone numbers, webhook URLs or keys in this repo. Webhook URLs and tokens live in Secret Manager or the alerting tool's own settings.
 
 How each source reaches Slack:
 
